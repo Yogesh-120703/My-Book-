@@ -1,4 +1,4 @@
-const CACHE_NAME = "My Book-v7";
+const CACHE_NAME = "My-Book-v7";
 const APP_FILES = ["./", "./index.html", "./manifest.json", "./Icons/icon-192.png", "./Icons/icon-512.png"];
 
 self.addEventListener("install", (event) => {
