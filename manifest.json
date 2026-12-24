@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Daily Habit Tracker",
-  "short_name": "Habit Tracker",
+  "name": "My Book",
+  "short_name": "My Book",
   "description": "A private, offline-friendly daily habit tracker.",
   "start_url": "./",
   "scope": "./",
